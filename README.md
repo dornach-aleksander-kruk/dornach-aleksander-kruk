@@ -85,10 +85,6 @@ A seven-agent OpenCode workflow: requirements → architectural challenge (devil
 ## 📊 GitHub activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/dornach-aleksander-kruk/dornach-aleksander-kruk/output/metrics.svg" alt="GitHub metrics: contribution calendar, languages and activity" width="100%" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=dornach-aleksander-kruk&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
