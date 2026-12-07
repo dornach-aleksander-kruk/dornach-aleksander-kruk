@@ -76,7 +76,11 @@ every change is covered by tests and reviewed before it ships.
 | 💬 **Real-time chat** | Built a chat microservice on ElysiaJS, Bun and WebSockets; migrated auth from Auth0 to Keycloak. |
 | 📐 **API-first** | Designed OpenAPI contracts up front so frontend and backend teams could work in parallel. |
 
-## 📌 Featured project
+## 📌 Featured projects
+
+### [🍁 Maple Leaf](https://github.com/dornach-aleksander-kruk/maple-leaf)
+
+An MCP server for [Joplin](https://joplinapp.org) that lets AI tools (Claude Code, Claude Desktop, Cursor, Zed…) search, read and write your notes and to-dos through the Joplin Data API. Built from scratch in TypeScript on the official MCP SDK. It has safety guardrails: deletes and full-body overwrites always ask you first via MCP elicitation, which the AI can't answer for you. It refuses duplicates and detects edit conflicts, and it's tested end-to-end against a throwaway Joplin in Docker (Testcontainers + Vitest).
 
 ### [🎼 Orchestry](https://github.com/dornach-aleksander-kruk/orchestry)
 
