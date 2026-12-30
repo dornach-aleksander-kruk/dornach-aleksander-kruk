@@ -86,6 +86,14 @@ An MCP server for [Joplin](https://joplinapp.org) that lets AI tools (Claude Cod
 
 A seven-agent OpenCode workflow: requirements → architectural challenge (devil's advocate) → implementation → independent review → QA → durable project memory. Each agent has a clear responsibility, a constrained permission model and a structured hand-off.
 
+### [🎯 Hitman](https://github.com/dornach-aleksander-kruk/hitman)
+
+A REST client that lives in your terminal: like Postman, but keyboard-driven, with every request in a plain YAML file. It has environments, response tests and Postman import, plus an MCP server that lets AI agents run your saved requests while environment values stay hidden. Built in Python with Textual and HTTPX.
+
+### [🍅 open-pomodoro](https://github.com/dornach-aleksander-kruk/open-pomodoro)
+
+A Pomodoro timer and logger for the terminal, [published on npm](https://www.npmjs.com/package/open-pomodoro). It has a full-screen TUI, a scriptable CLI with JSON output, tags, daily goals, stats and a heatmap. Data stays in a single local SQLite file, and closing the terminal never loses a session. Built in TypeScript with Ink.
+
 ## 📊 GitHub activity
 
 <p align="center">
