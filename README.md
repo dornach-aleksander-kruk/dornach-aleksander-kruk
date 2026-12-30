@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://dornach-aleksander-kruk.github.io/"><img src="https://img.shields.io/badge/Portfolio%20%26%20CV-12382F?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio and CV" /></a>
   <a href="https://www.linkedin.com/in/aleksander-kruk"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Warsaw%2C%20Poland-1a1b27?style=for-the-badge&logo=googlemaps&logoColor=7AA2F7" alt="Warsaw, Poland" />
   <img src="https://komarev.com/ghpvc/?username=dornach-aleksander-kruk&style=for-the-badge&color=7aa2f7&label=PROFILE+VIEWS" alt="Profile views" />
